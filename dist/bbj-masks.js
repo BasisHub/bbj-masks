@@ -673,7 +673,7 @@ var NumberMask = /*#__PURE__*/function () {
     key: "_shift",
     value: function _shift(number, precision, reverseShift) {
       if (reverseShift) precision = -precision;
-      var numArray = ('' + number).split('e');
+      var numArray = ('' + number).trim().split('e');
       return +(numArray[0] + 'e' + (numArray[1] ? +numArray[1] + precision : precision));
     }
   }, {
