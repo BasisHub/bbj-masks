@@ -1,6 +1,9 @@
 ; (function (root, undefined) {
   var NumbersProvider = [    
     { number: 123, mask: '000', expected: '123' },
+    { number: '100 ', mask: '000', expected: '100' },
+    { number: ' 100', mask: '000', expected: '100' },
+    { number: ' 7.256\t', mask: '0.00', expected: '7.26' },
     { number: 123, mask: '0000', expected: '0123' },
     { number: 1234, mask: '##,##0', expected: ' 1,234' },
     { number: 12345.67, mask: '-###,###,##0', expected: '      12,346' },

@@ -348,7 +348,7 @@ class NumberMask {
 
   static _shift(number, precision, reverseShift) {
     if (reverseShift) precision = -precision
-    var numArray = ('' + number).split('e')
+    var numArray = ('' + number).trim().split('e')
     return +(
       numArray[0] +
       'e' +
